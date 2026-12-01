@@ -1,4 +1,4 @@
-# AI Lead Manager 3.0  ракампдп
+# AI Lead Manager 3.0  ракампдпр
 
 
 Технический фундамент multi-tenant AI Sales Operator. Stage 5B-2 интегрирует
