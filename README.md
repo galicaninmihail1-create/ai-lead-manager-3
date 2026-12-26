@@ -1,7 +1,7 @@
 # AI Lead Manager 3.0  69
 
 
-Технический фундамент multi-tenant AI Sales Operator. Stage 5B-2 интегрирует 
+Технический фундамент mult i-tenant AI Sales Operator. Stage 5B-2 интегрирует 
 OpenAI-compatible qualification/draft adapters в безопасный AI executor. Режим по умолчанию
 остаётся полностью локальным `MOCK`; реальных AI-вызовов, credentials в репозитории,
 мессенджеров, CRM, фоновых задач и аутентификации пока нет.
